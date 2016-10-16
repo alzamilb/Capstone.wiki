@@ -1,1 +1,17 @@
-Welcome to the Capstone wiki!
+# Basic information
+* **Project:**[Unusual Objects on Road](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=198)
+* **Instructors:** Kevin McGrath, Kirsten Winters
+* **Client:** Fuxin Li
+* **TA:**
+* **Developers:** Xilun Guo, Basil Al Zamil, Tanner Fry.
+
+# Weekly Blog
+**Blog Questions:**
+* Plans for the coming week
+* Your progress since last week
+* Any problems you encountered
+
+**Developers:**
+* [Xilun Guo]()
+*
+*
