@@ -12,6 +12,6 @@
 * Any problems you encountered
 
 **Developers:**
-* [Xilun Guo]()
+* [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
 *
 *
