@@ -1,9 +1,9 @@
 # Base point for wiki update
 
 ******* Completed tasks:******
-1. 1. 1. 1) Setup Github
-1. 1. 1. 2) Setup Wiki
-1. 1. 1. 3) Wrote problem statement and documentation for Dr. Li.
+1. Setup Github
+1. Setup Wiki
+1. Wrote problem statement and documentation for Dr. Li.
 
 * Personal Tasks:
 1) Wrote the main body of the problem statement and did a large portion of the editing. 
