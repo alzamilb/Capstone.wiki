@@ -1,6 +1,6 @@
 # Base point for wiki update
 
-******* Completed tasks:******
+* **Completed tasks:**
 1. Setup Github
 1. Setup Wiki
 1. Wrote problem statement and documentation for Dr. Li.
