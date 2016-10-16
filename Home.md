@@ -13,5 +13,5 @@
 
 **Developers:**
 * [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
-*
-*
+* [Basil Al Zamil]
+* [Tanner Fry]
