@@ -12,6 +12,6 @@
 * Any problems you encountered
 
 **Developers:**
-* [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Basil_Alzamil
-* [Basil Al Zamil]
+* [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
+* [Basil Al Zamil](https://github.com/alzamilb/Capstone/wiki/Basil_Alzamil)
 * [Tanner Fry](https://github.com/alzamilb/Capstone/wiki/Tanner_Fry)
