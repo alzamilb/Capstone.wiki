@@ -1,4 +1,4 @@
-Completed Tasks from last week:
+**Completed Tasks from last week:**
 
 We wrote the project's Problem Statement, and contacted Dr. Li for his approval and signature. We also set up Github account, and Wiki.
 
