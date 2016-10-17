@@ -1,6 +1,6 @@
-**Completed Tasks from last week:**
+**Progress Since Last Week:**
 
-We wrote the project's Problem Statement, and contacted Dr. Li for his approval and signature. We also set up Github account, and Wiki.
+We wrote the project's Problem Statement, and contacted Dr. Li for his approval and signature. We also set up Github account, and GitHub Wiki.
 
 
 **Plans for next week:**
