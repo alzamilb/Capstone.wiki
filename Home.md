@@ -1,5 +1,5 @@
 # Basic information
-* **Project:**[Unusual Objects on Road](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=198)
+* **Project:** [Unusual Objects on Road](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=198)
 * **Instructors:** Kevin McGrath, Kirsten Winters
 * **Client:** Fuxin Li
 * **TA:** Nels Oscar
