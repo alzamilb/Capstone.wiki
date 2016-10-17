@@ -2,7 +2,7 @@
 * **Project:**[Unusual Objects on Road](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=198)
 * **Instructors:** Kevin McGrath, Kirsten Winters
 * **Client:** Fuxin Li
-* **TA:**
+* **TA:** Nels Oscar
 * **Developers:** Xilun Guo, Basil Al Zamil, Tanner Fry.
 
 # Weekly Blog
