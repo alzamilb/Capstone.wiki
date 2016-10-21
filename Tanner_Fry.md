@@ -1,5 +1,14 @@
 # Base point for wiki update
+# **_Week 4_**
+1. Progress: Continued iteration on problem statement, got feedback from Dr. Winters on how to improve the document. Was expecting feedback from Kevin however it looks like a mistake occurred and his scanned document had no feedback on it.
 
+1. Plan for next week: Complete problem statement documentation with another iteration. Create and work on first draft of the requirements document by MONDAY. Have copies of both emailed to Dr. Li by Monday for him to look over, give feedback, and sign on.
+
+1. Problems: Ran into conflicting information between McGrath and Winters. Also Feedback from scanned PDF from McGrath was non-existent. Assuming a mistake on Kevin's part. 
+
+
+
+# _**Week 3**_
 1. **Completed tasks:**
 * Setup Github
 * Setup Wiki
