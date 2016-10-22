@@ -1,4 +1,4 @@
-###H3 Fall 2016: Week 4###
+#H2 Fall 2016: Week 4###
 **Your progress since last week**
 1. We received Dr. Li's signature on the beginning of this week, since he was busy last week.
 
