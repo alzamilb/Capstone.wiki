@@ -1,5 +1,5 @@
 ## Fall 2016: Week 4##
-**Your progress since last week**
+####Your progress since last week####
 1. We received Dr. Li's signature on the beginning of this week, since he was busy last week.
 
 2. We received feedback from Dr. Winters on our previous problem statement. We wanted further details, so I spoke to Dr. Winters for further Details.
@@ -9,10 +9,10 @@ Based on Dr. Winters feedback, we revised out problem statement, we revised our 
 3. We had out first meeting with Nels Oscar. 
 
 
-**Any problems you encountered**
+####Any problems you encountered####
 We faced a slight conflict between technical writing, where the audience are from a technical background, and writing in a way that would appeal to the general audience, who are not necessarily from a technical background. 
 
-**Plans for the coming week**
+####Plans for the coming week####
 We will be working on the next assignment, Requirements documents, on Monday of next week, and ask Dr. Li for signature as early as Monday, in case there was any delays.
 
 
