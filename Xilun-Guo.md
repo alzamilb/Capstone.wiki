@@ -1,5 +1,5 @@
 
-# You progress since last week:
+You progress since last week:
 
 We wrote the problem statement and sent it and received it from the client. The client was not hundred percent satisfied with our first version, but we clearly got the main goal. We cited some sources and made some changes to satisfy the client and have his signature.
 
