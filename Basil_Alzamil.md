@@ -1,5 +1,5 @@
 ###Fall 2016: Week 4###
-**Your progress since last week**.
+**Your progress since last week**
 1. We received Dr. Li's signature on the beginning of this week, since he was busy last week.
 
 2. We received feedback from Dr. Winters on our previous problem statement. We wanted further details, so I spoke to Dr. Winters for further Details.
