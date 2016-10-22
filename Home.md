@@ -7,9 +7,9 @@
 
 # Weekly Blog
 **Blog Questions:**
-* Plans for the coming week
 * Your progress since last week
 * Any problems you encountered
+* Plans for the coming week
 
 **Developers:**
 * [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
