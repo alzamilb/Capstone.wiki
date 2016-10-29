@@ -1,4 +1,11 @@
 # Base point for wiki update
+# **_Week 5_**
+1. Progress: Created final draft of problem statement document which Dr. Li signed. Did a lot of work and revision to Requirements document, will expect a lot of changes and feedback from that.
+
+1. Plan for next week: Get Requirements document wrapped up and start to research algorithm functionality.
+
+1. Problems: Couple days team members were very busy which made it hard to get good group work and progress done. Might need to setup default time to work together during the week.
+
 # **_Week 4_**
 1. Progress: Continued iteration on problem statement, got feedback from Dr. Winters on how to improve the document. Was expecting feedback from Kevin however it looks like a mistake occurred and his scanned document had no feedback on it.
 
