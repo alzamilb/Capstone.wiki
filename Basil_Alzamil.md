@@ -1,11 +1,17 @@
 #Fall 2016#
 ## Week 5##
 ####Your progress since last week####
-
+We worked on the Requirements Documents this week, and turn in a great rough draft.
+We also met up as a group and discussed IEEE standards, and more in-depth details of our project, that are related to the Requirements Documents.  
 
 ####Any problems you encountered####
+We could not meet with Dr. Li, since he got sick. And we couldn't meet with our TA Nels Oscar either.
 
 ####Plans for the coming week####
+We are looking forward to receive feedback from Dr. Winters and Prof. McGrath, so we can edit and polish the Requirements Documents. Therefore, we can turn in a well-written final draft next Friday. 
+
+Also, we will be meeting with Nels next week, and with Dr. Li soon as his schedule allows.
+
 
 
 
