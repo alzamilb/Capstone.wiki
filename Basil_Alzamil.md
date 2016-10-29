@@ -1,4 +1,4 @@
-#Fall 2016:#
+#Fall 2016#
 ## Week 5##
 ####Your progress since last week####
 
