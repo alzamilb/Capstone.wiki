@@ -1,3 +1,13 @@
+#Fall 2016_Week 5
+Progress since last week:
+We have completed the rough draft of the requirements document, and we sent it to our client and was waiting for his feedback. We realized that there are some requirements that we still don't clearly understand. 
+
+Any problems you encountered:
+We haven't met with our client and TA this week as planned, so we got some sections confused on the requirements document such as IEEE 830 formatting, more necessary contents, and details about Gantt chart.
+
+Plans for the coming week:
+It is necessary for us to make an appointment with TA to figure out the problems we have incurred as described above. Also, we planned to finish it before Wednesday and turn it in with everyone signed so that we will have time to prepare next mission.
+
 #Fall 2016_Week 4
 Progress: We got some feedback and suggestion from Dr.Winters on the problem definition, and continue to edit the problem statement. We figured out how to use IEEE style in LaTex, and printed out a perfect look PDF. 
 
