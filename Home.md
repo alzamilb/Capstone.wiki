@@ -12,9 +12,9 @@
 * Plans for the coming week
 
 # Blog
-* [Fall Term]
-* [Winter Term]
-* [Spring Term]
+* [Fall Term](https://github.com/alzamilb/Capstone/wiki/Fall-Term-Weekly-Blog)
+* [Winter Term]()
+* [Spring Term]()
 
 **Developers:**
 * [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
