@@ -11,6 +11,11 @@
 * Any problems you encountered
 * Plans for the coming week
 
+# Blog
+* [Fall Term]
+* [Winter Term]
+* [Spring Term]
+
 **Developers:**
 * [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
 * [Basil Al Zamil](https://github.com/alzamilb/Capstone/wiki/Basil_Alzamil)
