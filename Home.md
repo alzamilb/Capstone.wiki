@@ -15,8 +15,3 @@
 * [Fall Term](https://github.com/alzamilb/Capstone/wiki/Fall-Term-Weekly-Blog)
 * [Winter Term]()
 * [Spring Term]()
-
-**Developers:**
-* [Xilun Guo](https://github.com/alzamilb/Capstone/wiki/Xilun-Guo)
-* [Basil Al Zamil](https://github.com/alzamilb/Capstone/wiki/Basil_Alzamil)
-* [Tanner Fry](https://github.com/alzamilb/Capstone/wiki/Tanner_Fry)
