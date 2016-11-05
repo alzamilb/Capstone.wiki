@@ -18,3 +18,13 @@ We encountered some trouble combining different feedbacks and guidelines from di
 
 ## Plan for next week: 
 My plan for next week is work on the Technical Research.
+
+# Xilun Guo
+## Progress since last week:
+We got some feedback from Dr. Winters and Dr. Li by the early of this week, and we thought the requirement document should be done before we met with Nels. We did a lot formating and content fixing, and finally we made the final draft ready by the end of Friday.
+
+## Any problems you encountered:
+We got a little trouble with the content of requirement document as we had different opinions from Dr. Winters, Dr. Li, and Nels. We didn't clearly understand how to format on IEEE 830, but we did figure out by the end of the day.
+
+## Plan for next week:
+Get the Technical Research finished as soon as possible, and start edit design document.
