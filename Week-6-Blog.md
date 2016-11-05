@@ -14,7 +14,7 @@ We received feedbacks from Dr. Winters and Dr. Li, and modified the Requirements
 We also met with TA Nels who also provided a great feedback, which improved our Requirements Document further.
 
 ## Any problems you encountered: 
-We encountered some trouble combining different feedbacks and guidelines from different instructors (Kevin, Dr. Winters, and Nels), since they provided different point of views. However, we were able to see combine their guidelines and point of views, and improved our Requirements Documents accordingly.
+We encountered some trouble combining different feedbacks and guidelines from different instructors (Kevin, Dr. Winters, and Nels), since they provided different point of views. However, we were able to combine their guidelines and point of views, and improved our Requirements Documents accordingly.
 
 ## Plan for next week: 
 My plan for next week is work on the Technical Research.
