@@ -7,3 +7,14 @@ I am personally getting very frustrated with the "technical" aspects of the docu
 
 ## Plan for next week: 
 Focus on technical document writing and research. Start thinking about the design document. 
+
+# Xilun Guo
+## Progress since last week:
+We divided up the future tasks, and I am personally taking the algorithm test within wide angle, rainy, snowy and sunny conditions. During the weekly meeting with Nels, we discussed our structure again, and there is still further development that we have to make. 
+
+## Any problems you encountered:
+We are still getting conflicts on the structure with IEEE830 format after this week meeting with Nels. 
+Considering there are lots of aspects that we don't have in our research project, we are having trouble on make the same structure as IEEE830.
+
+## Plan for next week:
+I will finish up the technical review and put our group's altogether to see if there anything else we could edit. Next Monday, we will start to work on the design document and begin to setup the hardware and software for getting the dataset.
