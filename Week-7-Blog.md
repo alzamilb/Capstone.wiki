@@ -22,13 +22,12 @@ I will finish up the technical review and put our group's altogether to see if t
 
 # Basil Alzamil
 ## Progress since last week: 
-We continued to work on the requirements document, and edited the document so it follows the IEEE guideline.
-We also met with Nels on Thursday, and he gave us feed back on the Requirements Document, and on our plans for the Technology Review.
+We continued to work on the requirements document, and edited it so it follows the IEEE guideline more precisely.
+We also met with Nels on Thursday, and he gave us feedback on the Requirements Document, and on our plans for the Technology Review.
 We also decided on each group member part of the Technology review. 
 
 ## Any problems you encountered: 
 We encountered a problem with the soft and hard requirements, which we are re-writing again.
-
 
 ## Plan for next week: 
 We are planning on having the technology review done by next week, and starting on the design document.
