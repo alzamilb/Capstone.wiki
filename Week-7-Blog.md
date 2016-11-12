@@ -18,3 +18,17 @@ Considering there are lots of aspects that we don't have in our research project
 
 ## Plan for next week:
 I will finish up the technical review and put our group's altogether to see if there anything else we could edit. Next Monday, we will start to work on the design document and begin to setup the hardware and software for getting the dataset.
+
+
+# Basil Alzamil
+## Progress since last week: 
+We continued on working on the requirements document, and edited the document so it follows the IEEE guideline.
+We also met with Nels on Thursday, and he gave us feed back on the Requirements Document, and on our plans for the Technology Review.
+We also decided on each group member part of the Technology review. 
+
+## Any problems you encountered: 
+We encountered a problem with the soft and hard requirements, which we are re-writing again.
+
+
+## Plan for next week: 
+We are planning on having the technology review done by next week, and starting on the design document.
