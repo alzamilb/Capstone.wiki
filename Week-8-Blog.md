@@ -7,3 +7,13 @@ Thankfully, not this week.
 
 ## Plan for next week: 
 Design document will be our main focus. We also have a meeting with Dr. Li to get some good communication time in. We also plan to meet this weekend to work on things. 
+
+# Xilun Guo
+## Progress since last week: 
+Finished up tech review individually, and it brings us into the same view and we know what exactly we are going to do for the later process. We have met with Nels, and we talked about the design document. 
+
+## Any problems you encountered: 
+While I was writing my tech review, I was confused about a couple test methods, but I will figure them out next Monday when we will meet with Dr.Li.
+
+## Plan for next week: 
+We plan to start the design document by this weekend, and we hope we can start to setup everything we need next week for collecting data after we will have meeting with Dr.Li.
