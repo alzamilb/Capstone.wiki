@@ -17,3 +17,15 @@ While I was writing my tech review, I was confused about a couple test methods, 
 
 ## Plan for next week: 
 We plan to start the design document by this weekend, and we hope we can start to setup everything we need next week for collecting data after we will have meeting with Dr.Li.
+
+# Basil Alzamil
+## Progress since last week: 
+We completed the tech review and submitted them. 
+We met with Nels and discussed the design document, future plans for our project, common patterns with senior projects and what to be aware of, and possible resources of our video collections.
+
+## Any problems you encountered: 
+I faced some troubles with finding out where would the camera that are used for our research be provided from which party. There was a few possibilities, such as borrowing a camera from OSU, or wether or not Dr. Li would be able to provide us with one.
+I contacted Dr. Li, and he said that he, and the research party, would cover the camera expenses for our project.
+
+## Plan for next week: 
+My plan next week is to work on the Design Document. Next week is important because I would be having more time to work on the project, since next week is thanks giving holidays.  
