@@ -5,7 +5,7 @@ We met with Dr. Li on Monday. We discussed the road map for our project, and we 
 My group and I will meet on Saturday to work on the Design Document.
 
 ## Any problems you encountered: 
-I was not satisfied with my grade on the tech review, although I spent a lot of time on it. For the design document, I will make sure that we are following the requirements and guidelines, and possibly have Dr. Winters, Kevin, or Nels take a quick look at it and offer suggestions on improving our design document.
+I was not satisfied with my grade on the tech review, although I spent a lot of time on it. For the design document, I will make sure that we are following the requirements and guidelines, and possibly have Dr. Winters, Kevin, or Nels take a quick look at it and offer suggestions for improvement.
 
 
 ## Plan for next week: 
