@@ -25,7 +25,7 @@ We met with Nels and discussed the design document, future plans of our project,
 
 ## Any problems you encountered: 
 I encountered some troubles during my tech review, particularly with finding out where would the camera, that we will be using to collect data our research, be provided from. There was a few possibilities, such as borrowing a camera from OSU, or wether Dr. Li would be able to provide us with one.
-I contacted Dr. Li, and Dr. Li and the research party are willing to cover the camera expenses for our project.
+We will be meeting Dr. Li next week and I will discuss this matter with him. 
 
 ## Plan for next week: 
 My plan next week is to work on the Design Document, and have it finalized before the end of next week. 
