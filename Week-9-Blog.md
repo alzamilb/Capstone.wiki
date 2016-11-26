@@ -1,6 +1,6 @@
 # Basil Al Zamil
 ## Progress since last week: 
-We met with Dr. Li on Monday. We discussed the road map for our project, and we talked about the camera equipments for our project. Dr. Li and the research party are generously willing to cover the camera expenses for our project.
+We met with Dr. Li on Monday. We discussed the road map for our project, obtaining the algorithms for the object detection from cityscapes, and camera equipments. Dr. Li guided us to the correct algorithms to use, and advised us on how to get the algorithms to work. For the camera equipments, Dr. Li and the research party are generously willing to cover the camera expenses for our project.
 
 My group and I will meet on Saturday to work on the Design Document.
 
