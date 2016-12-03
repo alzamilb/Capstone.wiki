@@ -14,3 +14,19 @@ We finished up the design document with the format that Dr.Winters recommended r
 The problem we encountered was same as perious wrting assignment since we got different suggestion from Dr.Winters and Nels. I was done a couple sections following by IEEE 1016, but I had to rewrite them to fit in the format we used base on the Dr.Winters's suggestion. I hadn't got enough time to do some parts I was supposed to do, but thank for my teammate done them. Also, I totally agree with how they would like to process for next step base on their sections in design document.
 ##Plan for next week:
 We got the fall term progress report left, and we will meet together at the weekend to record the video. More importantly, we will follow the plan we discuss in design document to setup hardware, and make everything ready for collecting data.
+
+#Basil Al Zamil
+##Progress since last week:
+I met with Dr. Winters this week and dicussed the design document with her. Dr. Winters advised us to follow a specific format and sent us a guideline to follow. We finished the Design Document on Friday. We Met with Nels, and met with our new TA who we will be meeting with on winter term.
+
+##Any problems you encountered:
+We encountered some confusion following the IEEE 1016 standards, since our project is a reseatch. However, Dr. Winter and Nels clarified and answered our questions.
+
+##Plans for next week:
+We are planning on finishing the progress report next week as a team, and finish off the term with a great presentation.  
+
+
+
+
+
+We finished the design document
