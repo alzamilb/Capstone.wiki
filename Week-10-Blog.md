@@ -17,16 +17,10 @@ We got the fall term progress report left, and we will meet together at the week
 
 #Basil Al Zamil
 ##Progress since last week:
-I met with Dr. Winters this week and dicussed the design document with her. Dr. Winters advised us to follow a specific format and sent us a guideline to follow. We finished the Design Document on Friday. We Met with Nels, and met with our new TA who we will be meeting with on winter term.
+I met with Dr. Winters this week and dicussed the design document with her. Dr. Winters advised us to follow a specific format and sent us a guideline to follow. We finished and submitted the Design Document on Friday. We Met with Nels, and met with our new TA who we will be meeting with on winter term.
 
 ##Any problems you encountered:
 We encountered some confusion following the IEEE 1016 standards, since our project is a reseatch. However, Dr. Winter and Nels clarified and answered our questions.
 
 ##Plans for next week:
 We are planning on finishing the progress report next week as a team, and finish off the term with a great presentation.  
-
-
-
-
-
-We finished the design document
