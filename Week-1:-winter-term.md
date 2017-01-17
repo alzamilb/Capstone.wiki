@@ -1,9 +1,12 @@
 #Basil Al Zamil
 ## Progress since last week:
+N/A
 
 ## Any problems you encountered:
+We encountered some problems deciding which member's computer should we set our testing software on. Tanner came up with a great idea where we can set a cloud platform, which enables all members to accesses software on the same platform. However, we are to meet with Kevin to discuss the clouds resources available for us.
 
 ## Plan for next week:
+We want to meet with our client, Dr. Li, as well as our new TA Shivani. In addition, we are going to organize the videos collected by both myself and Xilun, and categorize them according to geographical areas and whether condition.
 
 #Tanner Fry
 ## Progress since last week:
