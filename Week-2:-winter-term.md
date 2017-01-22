@@ -1,5 +1,7 @@
 #Xilun Guo
 
+
+#Basil Al Zamil
 ## Progress since last week:
 Our great team member Tanner talked to Kevin about loaning a linux machine, which we would be using to test our software remotely on that linux machine. That way, all of us three can use the same testing software.
 
