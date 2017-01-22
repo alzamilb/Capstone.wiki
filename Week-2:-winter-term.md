@@ -1,5 +1,12 @@
 #Xilun Guo
+## Progress since last week:
+Tanner got a Linux box from Kevin for setting up one public environment server so that we can work on testing different algorithms from multiple ends. After we met with Dr.Li, he provided us another option, which sounds better than the Linux box for our project since it got more power to handle the video data we collected. We will meet with a PHD student this weekend to figure out how to set everything up.
 
+## Any problems you encountered:
+We will see if we can figure out how to have full access to the server Dr.Li provided. If not, it would be the biggest problems we need to get it fix by next week.
+
+## Plan for next week:
+Hopefully, we will be able to get the access to the server and set up the environment correctly. Then we will start to test some dataset by next week. Our goal is testing 1GB videos for at least one algorithm. If everything goes well, we will plan to do as more as possible.
 
 #Basil Al Zamil
 ## Progress since last week:
