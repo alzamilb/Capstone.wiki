@@ -19,3 +19,16 @@ We haven't yet encountered problems that slowed down our progress, but we are ex
 
 ## Plan for next week:
 We would have our object recognition software ready to test our extracted objects from taken videos. In addition, we would start testing the extracted images form videos that were taken on winter break to initialize and test the processes of the object recognition software.
+
+
+#Tanner Fry
+## Progress since last week:
+Got Linux box from Kevin, started work on imaging it with a new OS. Ubuntu 16.04 is now on the machine and I handed information over to Kevin that he needed. I will give him the machine back on Tuesday. 
+
+We also met with Dr. Li and discussed details of this term goals. 
+
+## Any problems you encountered:
+While Kevin gave us the Linux box that we think will be helpful, Dr. Li suggested we us a OSU server to run out code as it will be much faster an powerful. 
+
+## Plan for next week:
+We are now in the process of getting access to the server and have sent off emails to the correct parties. 
