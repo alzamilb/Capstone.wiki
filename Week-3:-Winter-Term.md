@@ -5,6 +5,7 @@ We are on track to meet our time goal set out by Dr. Li
 
 ## Any problems you encountered:
 We do not have account access to the server at this time. Jialin is our access to the server.
+Basil has had some trouble getting the incremental images pulled out of the video feeds. Might have to put some time into helping him getting that figured out.
 
 ## Plan for next week:
-TBD
+Demo with Dr. Li on Monday, and then continue with trying new algorithms. Class on Thursday to get our midterm report sorted. 
