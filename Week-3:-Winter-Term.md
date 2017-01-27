@@ -1,7 +1,7 @@
 #Tanner Fry
 ## Progress since last week:
 We have server access and a start on running algorithms. Jialin has been extremely helpful in getting the code working. 
-We are on track to meet our time goal set out by Dr. Li.
+We are on track to meet our time goal set out by Dr. Li. Haven't done a whole lot of concrete work, have spent a lot of time working on all the background tasks. 
 
 ## Any problems you encountered:
 We do not have account access to the server at this time. Jialin is our access to the server.
