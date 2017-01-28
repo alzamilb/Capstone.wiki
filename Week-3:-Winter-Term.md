@@ -9,3 +9,14 @@ Basil has had some trouble getting the incremental images pulled out of the vide
 
 ## Plan for next week:
 Demo with Dr. Li on Monday, and then continue with trying new algorithms. Class on Thursday to get our midterm report sorted. 
+
+
+#Basil Alzamil
+## Progress since last week:
+We have set up the server for our algorithm testing. We started working on extracting video frames from our video footage. We also met with our TA who helped us with our vision and progress of our senior project.
+
+## Any problems you encountered:
+Our team encountered problems setting up the server and granting access to it. I also encountered problems extract images from the video footage, which I asked Tanner and Jacky for help.
+
+## Plan for next week:
+Our plan for next week is to meet with Dr. Li, and to have the object-recognition testing processes started.
