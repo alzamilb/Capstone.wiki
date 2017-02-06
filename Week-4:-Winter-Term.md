@@ -1,3 +1,12 @@
+#Xilun Guo
+## Progress since last week:
+We got everything setup for the first algorithm environment without errors. We were able to run through it with limited images since it took longer than we thought(around 8min per image).
+
+## Any problems you encountered:
+We had problems on setup bashrc and bash_profile for exporting result image, but we finally figure out with help from the OSU IT helper. After we run the algorithm, we didn't see the result we expected. There are all black without recognizing the trees and objects outside of the street, and it just recognized the partial of the vehicle on the road.
+
+## Plan for next week:
+We will meet with Dr.Li next Monday, and hopefully, we will be able to get some suggestion from him so that we can figure out if we did something wrong for the first algorithm testing. We plan to do a couple more algorithms testing next week with three different conditions (rainy, snowy, and sunny).
 
 #Tanner Fry
 ## Progress since last week:
