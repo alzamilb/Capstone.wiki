@@ -2,10 +2,10 @@
 
 #Tanner Fry
 ## Progress since last week:
-Did a lot of work on getting the server systems up and running. Everything should be working now and we are going to start algorithm testing this weekend.
+Jacky and I did a decent amount of work over the weekend to get the code up and running for a couple of the algorithms. Our FCN model is working, but does not have a learning model applied to it yet. The pyramid model is almost setup and should not take too much more work to get running. 
 
 ## Any problems you encountered:
-Still had some security and permission issues on the Steed server that we believe we finally got worked out. Also a line in our bashrc file turned out to be a problem and was causing an infinite number of thread processes to spawn when we logged into the server. I spent a couple hours working with IT to figure it out. We had to remove the line "newgrp lif-grp" from out bashrc file after first use.
+Mostly just coordination about what we are doing for the coming weeks. After talking with Dr. Li we think we have things worked out. 
 
 ## Plan for next week:
-We are meeting this weekend to get some algorithm work done so we are set for our demo with Dr. Li. Demo with Dr. Li on Monday, and then continue with trying new algorithms. The following weekend we are going to have to get our presentation done for our midterm report. 
+Meeting this weekend to get work done for the midterm. We need to sign up for expo, create a mini poster, do our document edits, upload things to One Note, and create our midterm report recording. 
