@@ -1,4 +1,13 @@
 
+#Xilun Guo
+## Progress since last week:
+We got one algorithm running with unexpected results, but we talked to Jialin and was trying to figure it out. We got another algorithm mostly setup with permission denies on two steps. We got a motio module installed by Todd, and we should be able to handle on the path changing and make it works in a couple days.
+
+## Any problems you encountered:
+We got permission deny on motio module install, which is necessary for the PSPNet algorithm setup. We can't find the command line to change the scale of result images in order to see more objects, but we do know there should be a way to do so.
+
+## Plan for next week:
+We have midterm report due next Friday by 5pm, we need to meet together before turn everything in. Since I have done all documents updated and videos recorded, I would focus on the coding stuff; hopefully, make FCN and PSPNet works as we expected.
 
 #Tanner Fry
 ## Progress since last week:
