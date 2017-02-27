@@ -17,3 +17,13 @@ We are having some organization and personal troubles.
 
 ## Plan for next week:
 Be ready for class on Tuesday start testing more on the PSPNet algorithm assuming the results look good. 
+
+#Basil Alzamil
+## Progress since last week:
+I started working on the third algorithm, dilation, and setting up the dependencies.
+
+## Any problems you encountered:
+I have encountered some troubles installing software on the steed server, that are required to to have the algorithms running.
+
+## Plan for next week:
+Have the third algorithm set and start to test images on them.
