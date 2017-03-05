@@ -11,6 +11,6 @@ For next week we want to start working on algorithm 4 and collect our datasets i
 ## Progress since last week:
 I started on the fourth algorithm, dilation, and my team members, Tanner and Xilun, helped me with the initial processes of setting it up.
 ## Any problems you encountered:
-I am struggling with setting up the software required for the algorithms, since we do not have a sudo permission over the steed server to install software. I am currently looking for alternative ways to install the required softwares. The last option would be to contact the IT and have them install the software needed.
+I am currently struggling with setting up the software required to have the algorithms running, since we do not have a sudo permission over the steed server to install software. I am currently looking for alternative ways to install the required softwares. The last option would be to contact the IT and have them install the software needed.
 ## Plan for next week:
 My plan for next week is to have the fourth algorithm running, and I would have a couple of road extracted pictures tested on them.
