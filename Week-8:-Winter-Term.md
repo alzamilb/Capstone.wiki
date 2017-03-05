@@ -3,7 +3,7 @@
 We had a class meeting on Tuesday, which help us to go over what we are about to doing in the expo. I am starting setup the RefineNet algorithm, and I got the trained model already. 
 
 ## Any problems you encountered:
-We didn't encounter any problems this week.
+I didn't encounter any problems this week.
 
 ## Plan for next week:
 For next week, we are planning to test all data we have and start to analyze specifically for PSPNet.
