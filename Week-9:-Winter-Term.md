@@ -1,10 +1,10 @@
 
 #Tanner Fry
 ## Progress since last week:
-Had a meeting with Shivani to get thing smoothed out for the presentation next week. Also spent many, many hours working on getting the PSPNet algorithm up and running. After having a quick work session with Kevin we got it figured out it ended up being a pathing issue because of how a function worked. 
+Met with Dr. Li and updated him on our progress. Also showed him the image processing we have done. He Seemed happy with our progress but asked us to have everything done and tested by the end of the term. Started pulling frames out of  our entire dataset after a lot of work getting things put together.
 
 ## Any problems you encountered:
-We are having some organization and personal troubles.
+Nope
 
 ## Plan for next week:
-Be ready for class on Tuesday start testing more on the PSPNet algorithm assuming the results look good. 
+Finish pulling out images and work on testing our algorithms. 
