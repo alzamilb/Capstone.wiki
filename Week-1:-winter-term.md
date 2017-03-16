@@ -1,4 +1,4 @@
-#Basil Al Zamil
+# Basil Al Zamil
 ## Progress since last week:
 N/A
 
@@ -8,7 +8,7 @@ We encountered some problems deciding which member's computer should we set our 
 ## Plan for next week:
 We want to meet with our client, Dr. Li, as well as our new TA Shivani. In addition, we are going to organize the videos collected by both myself and Xilun, and categorize them according to geographical areas and whether condition.
 
-#Tanner Fry
+# Tanner Fry
 ## Progress since last week:
 N/A
 ## Any problems you encountered:
@@ -17,7 +17,7 @@ We had some schedule and communication conflicts to start off this new term, we 
 Our temporary solution is to try and find an online VM solution that we can all access and do work on and that maintains itself in the cloud. That way we can have a consistent base to work from. I plan to talk to Kevin about this on Tuesday.
 We are also going to meet with Dr. Li in the coming week, and meet with Shivani our new TA this Wednesday and communicate things through. 
 
-#Xilun Guo
+# Xilun Guo
 ## Progress since last week:
 We made sure the video data which was collected during the break can be used for the algorithm testing.
 ## Any problems you encountered:
