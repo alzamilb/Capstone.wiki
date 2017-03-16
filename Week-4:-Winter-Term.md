@@ -1,4 +1,4 @@
-#Xilun Guo
+# Xilun Guo
 ## Progress since last week:
 We got everything setup for the first algorithm environment without errors. We were able to run through it with limited images since it took longer than we thought(around 8min per image).
 
@@ -8,7 +8,7 @@ We had problems on setup bashrc and bash_profile for exporting result image, but
 ## Plan for next week:
 We will meet with Dr.Li next Monday, and hopefully, we will be able to get some suggestion from him so that we can figure out if we did something wrong for the first algorithm testing. We plan to do a couple more algorithms testing next week with three different conditions (rainy, snowy, and sunny).
 
-#Tanner Fry
+# Tanner Fry
 ## Progress since last week:
 Did a lot of work on getting the server systems up and running. Everything should be working now and we are going to start algorithm testing this weekend.
 
@@ -20,7 +20,7 @@ We are meeting this weekend to get some algorithm work done so we are set for ou
 
 
 
-#Basil Alzamil
+# Basil Alzamil
 ## Progress since last week:
 We finally have the server running on steeda, which was a huge hassle to set it up by Tanner and Jacky. We also planned on the initial testing of the video footage.
 
