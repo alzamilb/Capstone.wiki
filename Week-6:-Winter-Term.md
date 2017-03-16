@@ -1,4 +1,4 @@
-#Xilun Guo
+# Xilun Guo
 ## Progress since last week:
 We focused on edit all midterm report document for this week. We went out the requirement and design documents, which was written in fall term, and we made a ppt as well as a progress report document for what we have done and what we left to do; also, we recorded a video to explain the progress including the problem we encountered with solutions. 
 
@@ -9,7 +9,7 @@ Since all of us got a lot of stuff to do this week, rather than meet together an
 We are planning to test the FCN algorithm with the test case, which the designer in cityscape have been used. Once it works, we will do the same process for PSPNet algorithm. If we got the results are what we expected, we will start to test our data once again.
 
 
-#Tanner Fry
+# Tanner Fry
 ## Progress since last week:
 Spent most of this week doing work for the midterm report. We met over the weekend and got the recording section done mostly. By Friday we should have everything put together to turn in. 
 
@@ -20,7 +20,7 @@ I am becoming more and more frustrated at our scheduling and time conflicts. Eve
 I am debating on just setting up a mandatory time that fits all of our schedules every week, because we have been way too inefficient with our time recently.
 
 
-#Basil Al Zamil
+# Basil Al Zamil
 ## Progress since last week:
 We spent a lot of time working the midterm report, which includes editing documents, recording progress report, and writing the sections of the midterm report.
 
