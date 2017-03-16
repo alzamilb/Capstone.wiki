@@ -1,5 +1,5 @@
 
-#Xilun Guo
+# Xilun Guo
 ## Progress since last week:
 We got one algorithm running with unexpected results, but we talked to Jialin and was trying to figure it out. We got another algorithm mostly setup with permission denies on two steps. We got a motio module installed by Todd, and we should be able to handle on the path changing and make it works in a couple days.
 
@@ -9,7 +9,7 @@ We got permission deny on motio module install, which is necessary for the PSPNe
 ## Plan for next week:
 We have midterm report due next Friday by 5pm, we need to meet together before turn everything in. Since I have done all documents updated and videos recorded, I would focus on the coding stuff; hopefully, make FCN and PSPNet works as we expected.
 
-#Tanner Fry
+# Tanner Fry
 ## Progress since last week:
 Jacky and I did a decent amount of work over the weekend to get the code up and running for a couple of the algorithms. Our FCN model is working, but does not have a learning model applied to it yet. The pyramid model is almost setup and should not take too much more work to get running. 
 
@@ -22,7 +22,7 @@ Meeting this weekend to get work done for the midterm. We need to sign up for ex
 
 
 
-#Basil Alzamil
+# Basil Alzamil
 ## Progress since last week:
 I've been sick for the past week so I did not attend meeting with the TA, group, or client. However, I've set up the testing environment on steed, edited the problem statement, and work with my group on the midterm report. My group and I are also meeting on Saturday to revise out individual work and progress further. 
 
