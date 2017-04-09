@@ -8,3 +8,5 @@ I made progresses on the third algorithm, dilation, but I am still working on ha
 
 ## Plan for next week:
 I am aiming to have the algorithm running by the end of next week at the most. I am meeting with Kevin next week if I encountered any difficulties.  
+
+We are also collecting more video footage this term and testing it.
