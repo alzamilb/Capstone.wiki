@@ -12,6 +12,6 @@
 * Plans for the coming week
 
 # Blog
-* [Fall Term](https://github.com/alzamilb/Capstone/wiki/Fall-Term-Weekly-Blog)
-* [Winter Term]()
+* [Fall Term](https://github.com/alzamilb/Capstone/wiki/0Fall-Term-Weekly-Blogs)
+* [Winter Term](https://github.com/alzamilb/Capstone/wiki/1Winter-Term-Weekly-Blogs)
 * [Spring Term]()
