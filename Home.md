@@ -14,4 +14,4 @@
 # Blog
 * [Fall Term](https://github.com/alzamilb/Capstone/wiki/0Fall-Term-Weekly-Blogs)
 * [Winter Term](https://github.com/alzamilb/Capstone/wiki/1Winter-Term-Weekly-Blogs)
-* [Spring Term]()
+* [Spring Term](https://github.com/alzamilb/Capstone/wiki/2Spring-Term-Weekly-Blogs)
