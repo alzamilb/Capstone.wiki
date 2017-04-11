@@ -1,3 +1,13 @@
+# Tanner Fry
+## Progress since last week:
+Met with Dr. Li this week to demo what we had gotten done so far. Along with this we got a roadmap set for what needs to be done for the rest of the term.
+## Any problems you encountered:
+Not this week, we just started to get back into working. 
+
+## Plan for next week:
+Start annotating images by hand. Collect unusual object images to test on RefineNet.
+
+
 # Xilun Guo
 ## Progress since last week:
 We met with our client on Thursday for demoing our data results and explaining where we are. He then asked what the project need to proceed in the next month by collecting more dataset from YouTuBe as well as road recording in order to make to RefineNet fail to recognize any objects.
