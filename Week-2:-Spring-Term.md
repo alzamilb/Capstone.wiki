@@ -1,3 +1,11 @@
+# Xilun Guo
+## Progress since last week:
+
+## Any problems you encountered:
+
+## Plan for next week:
+
+
 # Tanner Fry
 ## Progress since last week:
 Did some review of our poster, and am continuing with edits to it. Did some refinement thinking on how to present our project as we met with a second group on Friday to demo our presentations for EC. Got some valuable feedback from the process. 
