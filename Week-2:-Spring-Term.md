@@ -1,10 +1,10 @@
 # Xilun Guo
 ## Progress since last week:
-
+I didn't get all 500 images data annotation done by this week, but I got some more data ready to have refinenet to test. I used Octave to study the machine learning course, but it is similar to the Matlab on the main working chain. Tried to change some m file, but I didn't notice any effects on the output. 
 ## Any problems you encountered:
-
+Haven't figure out most refinenet files do to be trained. I don't understand the usage of most libraries they used to build their python script.
 ## Plan for next week:
-
+Divide the work to get the annotation done for the new data. Do more research on the libraries of python for deep learning.
 
 # Tanner Fry
 ## Progress since last week:
