@@ -17,3 +17,15 @@ We still have no feedback from Kevin on our poster.
 ## Plan for next week:
 Do a lot of image recognition labeling for the project. Jacky and I plan to each doing 100 images, which will just take time to get done. Hopefully next week I have more time to get project work done. 
 
+# Basil Alzamil
+## Progress since last week:
+I got the algorithm to work. However, the algorithm only recognizes cars, while it leaves everything else un registered. 
+
+I met with Dr. Winters along with a conference call with Kevin, discussing the difficulties and progress of our project, and solutions to them. Kevin advised me to reach out to two professors at OSU who are specialized in the area of our research.
+
+## Any problems you encountered:
+Kevin is hard to get a hold of.
+
+## Plan for next week:
+I'm planning on looking further into the algorithm and see if I can improve it. I will achieve this by reaching out to Dr. Li, and sending him the results that I've had so far. Then reaching out to the two professors that Kevin advised me to reach out to.
+
