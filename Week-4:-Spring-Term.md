@@ -1,3 +1,13 @@
+# Xilun Guo
+## Progress since last week:
+I basically spent around 3 hours on comparing the base images and the processed images under raining case (There are over 100 images are randomly chosen to analyze over 1000 images total). Then I collected the data we all recorded and made the Chart to represent the performance of refineNet under all conditions. We then put everything to the poster with replacing the previous dataset with the new ones and the annotation. Finally, I just put the description and guideline for user to check our dataset or how the algorithm ran.
+
+## Any problems you encountered:
+I didn't encounter any specific serious problem but just felt that the way to do the analysis was a little bit silly and the works were super limited. 
+
+## Plan for next week:
+Working on the Final Report, preparing for the wired writing assignment as well as presentations in expo. 
+
 # Basil Alzamil
 ## Progress since last week:
 We met as a group to work on the poster, github posts, and our data analysis. We took a picture for our poster, edited out poster, and entered the values and gathered the data results.
