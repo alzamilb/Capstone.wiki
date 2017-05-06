@@ -1,3 +1,15 @@
+# Xilun Guo
+## Progress since last week:
+Collected 20 hours videos and extracted into another 2000 images based on specific conditions need.
+Exchanged projects description with George on Tuesday and got the WIRED Assignment done by Thursday. 
+
+## Any problems you encountered:
+Nope.
+
+## Plan for next week:
+Getting more data collection and processing all new data.
+Preparing for expo.
+
 # Tanner Fry
 ## Progress since last week:
 Had a slow week again after spending a lot of time meeting deadlines. This week was just doing the wired assignment and collecting more unusual objects.
