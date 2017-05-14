@@ -17,3 +17,13 @@ Getting sick.
 
 ## Plan for next week:
 Expo time! 
+
+# Basil Alzamil
+## Progress since last week:
+We met with our TA and we started the report processes.
+
+## Any problems you encountered:
+Conflict with other classes slowed down my progress, but I will be spending the weekend on the reports.
+
+## Plan for next week:
+Expo.
