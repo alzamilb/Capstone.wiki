@@ -1,3 +1,17 @@
+# Xilun Guo
+## Progress since last week:
+I have video recording, ppt, and written report of our midterm done and 6000 new images data were processed. 
+Expo was done and we went through our project to many different levels audiences. 
+Most of them like our project and felt cool about it.
+
+## Any problems you encountered:
+We didn't have audiences wanted to check out more data we got on our laptop.
+Lacking socket during expo made us unable to show more images on the monitor.
+
+## Plan for next week:
+We are planning to get as much as data our client wants.
+Also, ready to wrap up the final report.
+
 # Basil Alzamil
 ## Progress since last week:
 Expo! We made it to Expo and presented our cool project to different audiences. 
