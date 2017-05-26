@@ -8,7 +8,7 @@ The project sharpened my Linux skills, and I thought that was the most important
 
 ## What skills do you see yourself using in the future?
 The first skills was Linux skills. 
-The second was knowing how to make systems fail. In our project, it was learning how to make the algorithms fail. The reason this is valuable is that I want to be an expert in Computer Security, Network Security to be specific, and knowing how to make system fail is a valuable skill in that field.
+The second was knowing how to make systems fail. In our project, it was learning how to make the algorithms fail. The reason this is valuable is that I want to be an expert in Computer Security, Network Security to be specific, and knowing how to make systems fail is a valuable skill in that field.
 
 ## What did you like about the project, and what did you not?
 I liked the learning processes. I liked learning how image recognition algorithms work. What I did not like was presenting something that I was not passionate about, while most of my fellow students were enthusiastic about their projects.
