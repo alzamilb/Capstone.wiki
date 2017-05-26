@@ -22,7 +22,7 @@ I learned teamwork. I learned how to work with others in a tech environment. I l
 Absolutely. We did a great work and we detected flaws in the system, which was the goal of the project.
 
 ## If your project were to be continued next year, what do you think needs to be working on?
-Although it might be challenging, we would fix the errors on the algorithms. 
+Although it might be challenging, we would fix the errors on the algorithms, and change the algorithm code to where it registers the objects that it failed to recognize. 
 
 ## Speak a little about your expo experience.
 We were seated behind the south door, so we did not have enough traffic. However, we met different people from different backgrounds, from people in high school to engineers from intel. So we had to calibrate and use different language depending on our audience. 
