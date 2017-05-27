@@ -1,3 +1,32 @@
+# Xilun Guo
+
+## If you were to redo the project from Fall term, what would you tell yourself?
+I would deeply talk to our client and Kevin about our about how to process our project at the first place rather than put too much time on editing report or tasks plan.
+
+## What's the biggest skill you've learned?
+Beside technic stuff, I learn the biggest skill ought to be time management as teamwork.
+
+## What skills do you see yourself using in the future?
+Research skill, teamwork, Linux operation, data management, basic machine learning, and writing report to explain what I did and how I did it.
+
+## What did you like about the project, and what did you not?
+I like the idea of the project to test the actual machine learning algorithm with different learning models. However, I was hoping the open source algorithms we can access to would be more close to the real world usage, it might be impossible to test the system that Tesla car is using, thought. We learning a lot machine learning related stuff with applying the algorithms CityScape provided. So it hard to say which part I don't like, there is always the other way to look at.
+
+## What did you learn from your teammates?
+From this one year project, I learn most from the teamwork is communication the most important ever. Even you know a lot, if you can't clearly tell others what is it, it will turn out to nothing. Tanner always talks slowly and carefully when the things are related to some technic stuff so that people can understand; on the other hand, I had some great ideas(I thought), but I can't perfectly present my speech to let other understand sometimes.
+
+## If you were the client for this project, would you be satisfied with the work done?
+I think so since we have already achieved our original goal.
+
+## If your project were to be continued next year, what do you think needs to be working on?
+I am not sure actually. If I know it would be a two-year project, I would take some machine learning courses and do a lot of research on my own time during the first year so that we might be able to help the algorithms developers to create a better model or make the improve the accuracy of the algorithm.
+
+## Speak a little about your expo experience.
+From the expo experience, I personally think it was not perfect to present that way. I was thinking to put all of our failure data onto two monitors so that it would make more sense to the audiences about how is the performance of the RefineNet and the accuracy from the different condition with different objects.
+I used my lunch time to go through most of the capstone projects, and I found that there not many projects are code intense required. Thus, I think that design and testing should be two big time-consuming parts for most projects.
+
+
+
 # Basil Al Zamil
 
 ## If you were to redo the project from Fall term, what would you tell yourself?
