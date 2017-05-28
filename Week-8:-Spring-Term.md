@@ -58,4 +58,32 @@ We were seated behind the south door, so we did not have enough traffic. However
 
 Moreover, Expo was a great experience where I enjoyed presenting, and enjoyed learning about my fellow students' projects as well.
 
+**************************************************************************************************************************
 
+# Tanner Fry
+
+## If you were to redo the project from Fall term, what would you tell yourself?
+Definitly do more upfront research to figure out the best way to tackle the problem. We had too many mid-progress shifts that messed things up. 
+
+## What's the biggest skill you've learned?
+Oh, all about the Linux environment and Matlab. Just a lot of useful skills for the workplace, maybe nothing super specific but just a lot of scripting methods. 
+
+## What skills do you see yourself using in the future?
+Mostly people skills and using Linux servers. The amount of time spent on Linux environments was enough for a lifetime. 
+
+## What did you like about the project, and what did you not?
+I enjoyed the image work and the methodology behind the project. We had a clear case of failure from the Tesla crash, and we followed that line of thinking with the scientific method. I also enjoyed seeing our hardwork payoff with good algorithm results. I did not like that the project was a bit different than I interpreted from the description at the start of the year. In my view I though we were going to be doing a lot more hands on work with a professional collection apparatus and etc. Also the aspect of having to work with a team of people I hadn't met before for the whole year was daunting.   
+
+## What did you learn from your teammates?
+Everyone has different priorities and goals, everyone interprets a problem or assignment differently, everyone has different views on what is appropriate and professional, and not everyone is going to agree with me. I would say I learned the most about different cultures from the teammates diverse backgrounds. 
+
+## If you were the client for this project, would you be satisfied with the work done?
+I would say so, we completed what we were asked to. I would personally have liked to have seen more, but given the situation I would be happy with it. 
+
+## If your project were to be continued next year, what do you think needs to be working on?
+I think it would be best to start our own algorithm or start to modify the ones we tested. 
+From there just see what we can develop and improve. 
+
+## Speak a little about your expo experience.
+Expo sucked, there is no nice way to put it. The staff were disorganized, we didn't get a power strip until after 1 PM, our tables were not setup until almost the start of expo, the posters were unorganized, we were pushed into a corner that didn't get much traffic, and Basil did not show up in the morning. 
+It was nothing within Kevin's control, it was all on the people organizing the expo and I would highly suggest that group not get a chance to do it again.   
