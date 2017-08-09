@@ -85,5 +85,5 @@ I think it would be best to start our own algorithm or start to modify the ones 
 From there just see what we can develop and improve. 
 
 ## Speak a little about your expo experience.
-Expo sucked, there is no nice way to put it. The staff were disorganized, we didn't get a power strip until after 1 PM, our tables were not setup until almost the start of expo, the posters were unorganized, we were pushed into a corner that didn't get much traffic, and Basil did not show up in the morning. 
+Expo sucked, there is no nice way to put it. The staff were disorganized, we didn't get a power strip until after 1 PM, our tables were not setup until almost the start of expo, the posters were unorganized, we were pushed into a corner that didn't get much traffic.
 It was nothing within Kevin's control, it was all on the people organizing the expo and I would highly suggest that group not get a chance to do it again.   
